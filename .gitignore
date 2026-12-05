@@ -1,0 +1,34 @@
+# Dependências e builds locais
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vercel e variáveis de ambiente
+.vercel/
+.env
+.env.*
+!.env.example
+
+# Skills e configurações locais de agente
+.agents/
+.gemini/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editores e Sistema (Windows / macOS)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
